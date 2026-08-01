@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>Tracelytics.DotNet</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Tracelytics Engineering Team</Authors>
+    <Description>Official Tracelytics AI Observability &amp; Exception Tracking SDK for .NET 8.0 and ASP.NET Core</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+</Project>
